@@ -151,9 +151,10 @@ setprototypeof@~1.2.0:
   resolved "https://registry.yarnpkg.com/setprototypeof/-/setprototypeof-1.2.0.tgz#66c9a24a73f9fc28cbe66b09fed3d33dcaf1b424"
   integrity sha512-E5LDX7Wrp85Kil5bhZv46j8jOeboKq5JMmYM3gVGdGH8xFpPWXUMsNrlODCrkoxMEeNi/XZIwuRvY4XNwYMJpw==
 
-"static-auth@file:static-auth-v2.2.4.tgz":
+static-auth@^2.2.4:
   version "2.2.4"
-  resolved "file:static-auth-v2.2.4.tgz#c24bfbf65a8983e929e75aee3b0c76ffdd92aef3"
+  resolved "https://registry.yarnpkg.com/static-auth/-/static-auth-2.2.4.tgz#0ff16f34eebde9dc30e3486c33ebe10930d486e8"
+  integrity sha512-6PycSS6l5T/C356RQnocwar701SDyOgK61VYqUTyC1tiJsFxRwG+ndifARBsKJyeer21h+diOnSn6qIhcfu1KA==
   dependencies:
     basic-auth "^3.0.0"
     serve-static "^2.2.1"

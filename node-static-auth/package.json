@@ -1,6 +1,6 @@
 {
   "dependencies": {
     "safe-compare": "^1.1.4",
-    "static-auth": "file:static-auth-v2.2.4.tgz"
+    "static-auth": "^2.2.4"
   }
 }
